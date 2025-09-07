@@ -28,17 +28,13 @@ python facemask.py
 
 - Press `q` to quit webcam detection.
 
-## License
 
-MIT
+##Output
+![WhatsApp Image 2025-09-07 at 18 27 17_6c8f8e73](https://github.com/user-attachments/assets/9a6b3ef7-1763-487a-8cd2-d85b4c053ede)
+![WhatsApp Image 2025-09-07 at 18 27 18_bc0471ae](https://github.com/user-attachments/assets/ecefdf6d-8d89-4d2e-b098-93f7b1d63187)
 
-## Gitignore
 
-```
-*.h5
-__pycache__/
-train/
-test/
-```
+
+
 
 
